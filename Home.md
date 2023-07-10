@@ -9,7 +9,7 @@ Curing Station for resin 3D printers, running on **ESP8266 / ESP32**.
 #
 
 ### Instructions for DIY enthusiasts:
- - Parts,  
+ - [Parts](https://github.com/alx3dev/UV-Curing-Station/wiki/Parts),  
  - Wiring,  
  - Firmware,  
  - WiFi Control app.  
